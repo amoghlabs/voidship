@@ -4,6 +4,8 @@
 
 Sail a world of 28 islands, follow Mara's letter to the Sunken Belfry, or take on the three captains of the ghost fleet.
 
+Mara’s letter plays as soon as you open the game. If your browser blocks audio, choose **Play with sound** to hear it from the beginning. Press **Space** to pause or **Esc** to skip. **Watch prologue** replays the film without changing your save.
+
 ## Your first voyage
 
 Choose **Begin adventure** to start on foot. Use **WASD** to move, drag to look around and press **E** to speak to Mara. Follow the road north to the belfry.
@@ -14,4 +16,4 @@ On foot, hold **J** to cut, press **K** for a heavy strike, hold **V** to guard,
 
 ## Playing offline
 
-Download the raw `index.html` and open it in a WebGL 2 browser. The game and its asset credits are embedded. Saves are local to each browser, device and site. The downloadable HTML and the Windows Unreal edition have separate saves.
+Download the raw `index.html` and open it in a WebGL 2 browser. The game and its asset credits are embedded. Saves are local to each browser, device and site.
